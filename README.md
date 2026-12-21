@@ -20,3 +20,6 @@
 | 9 | 6 | 15 |
 
 **Simulation Link:** https://www.edaplayground.com/x/j9qw
+## Simulation Output
+
+![4-bit Adder Output](output.png)
